@@ -1,0 +1,15 @@
+body
+{
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    background-color: #e7e7e7;
+    background-image: url(../image/small\ pic.png);
+}
+.card
+{
+    border-color: #ffc107;
+}
+.card-text
+{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
